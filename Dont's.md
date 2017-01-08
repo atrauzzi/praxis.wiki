@@ -7,6 +7,7 @@ This is a list of things that you might be inclined to do or make, but are expli
    - Instead, consider putting the desired functionality inside of your domain models
  - Projections
    - Your domain model should be structured such that the bare minimum amount of data is always retrieved
+   - Don't sweat a few additional columns being retrieved - again, your domain model should be modular via `Include`s during query building
  - DTO classes for use between your infrastructure and your domain
    - Instances of your domain objects are sufficient and give your project a consistent data structure to rally around
    - Remember, your domain objects don't always have to be fully hydrated when fetched
