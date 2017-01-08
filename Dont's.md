@@ -5,6 +5,10 @@ This is a list of things that you might be inclined to do or make, but are expli
    - Your `DbContext` is your repository.
  - Classes with the word `Helper` in their name
    - Instead, consider putting the desired functionality inside of your domain models
+ - Classes with the word `Mapper` in their name
+   - Your domain objects should be sufficient most of the time
+   - Consider creating extension methods or alternate constructors
+   - Be vigilant for reasons to avoid creating classes just to perform mapping, usually a sign of troubles in your layering or integration
  - Projections
    - Your domain model should be structured such that the bare minimum amount of data is always retrieved
    - Don't sweat a few additional columns being retrieved - again, your domain model should be modular via `Include`s during query building
