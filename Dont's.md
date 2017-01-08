@@ -21,3 +21,6 @@ This is a list of things that you might be inclined to do or make, but are expli
  - C# `foreach`
    - Do not use them
    - Instead, use the LINQ `ForEach` - if it's not available, try adding a `ToList` first
+ - Templates
+   - Only reference JavaScript or CSS from templates referenced by controllers. Or, put differently, don't reference JavaScript or CSS from partials or layouts.
+   - Only reference one JavaScript and one CSS file per page.
