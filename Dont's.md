@@ -14,3 +14,6 @@ This is a list of things that you might be inclined to do or make, but are expli
    - Don't catch exceptions for the sole purpose of logging
    - Don't catch exceptions unless you intend for processing to continue
    - Most of the time, you will not need to catch an exception at the same level as the statement that triggers it
+ - Domain models in the DI/IoC container
+   - They do not belong there as their lifecycle cannot reliably participate in this system
+   - Consider creating infrastructure services or find improvements in how and what values you are passing to your logic layers
