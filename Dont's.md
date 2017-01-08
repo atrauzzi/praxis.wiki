@@ -1,6 +1,8 @@
 This is a list of things that you might be inclined to do or make, but are explicitly forbidden in this design.
 
  - Classes with the word `Repository` in their name
+   - Make extension methods for `IQueryable` or `IEnumerable` off of your domain objects
+   - Your `DbContext` is your repository.
  - Classes with the word `Helper` in their name
    - Instead, consider putting the desired functionality inside of your domain models
  - Projections
