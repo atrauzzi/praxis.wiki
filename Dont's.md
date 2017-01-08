@@ -17,3 +17,6 @@ This is a list of things that you might be inclined to do or make, but are expli
  - Domain models in the DI/IoC container
    - They do not belong there as their lifecycle cannot reliably participate in this system
    - Consider creating infrastructure services or find improvements in how and what values you are passing to your logic layers
+ - `foreach`
+   - Do not use them
+   - Instead, use the LINQ `ForEach` - if it's not available, try adding a `ToList` first
