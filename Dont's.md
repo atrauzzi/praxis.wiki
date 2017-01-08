@@ -1,4 +1,4 @@
-This is a list of things that you might be inclined to make, but are explicitly forbidden in this design.
+This is a list of things that you might be inclined to do or make, but are explicitly forbidden in this design.
 
  - Classes with the word `Repository` in their name
  - Classes with the word `Helper` in their name
