@@ -1,4 +1,4 @@
-This is a list of things that you might be inclined to do or make, but are explicitly forbidden in this design.
+This is a list of things that you might be inclined to do or make, but are explicitly forbidden as part of the conventions for this project.
 
  - Classes with the word `Repository` in their name
    - Make extension methods for `IQueryable` or `IEnumerable` off of your domain objects
