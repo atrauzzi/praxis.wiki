@@ -1,7 +1,7 @@
 This is a list of things that you might be inclined to do or make, but are explicitly forbidden as part of the conventions for this project.
 
  - Classes with the word `Repository` in their name
-   - Make extension methods for `IQueryable` or `IEnumerable` off of your domain objects
+   - Make extension methods for `IQueryable` or `IEnumerable`
    - Your `DbContext` is your repository.
  - Classes with the word `Helper` in their name
    - Instead, consider putting the desired functionality inside of your domain models
