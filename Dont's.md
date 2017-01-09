@@ -28,5 +28,10 @@ This is a list of things that you might be inclined to do or make, but are expli
  - Templates
    - Only reference JavaScript or CSS from templates referenced by controllers. Or, put differently, don't reference JavaScript or CSS from partials or layouts.
    - Only reference one JavaScript and one CSS file per page.
+ - Controllers & Actions
+   - Actions must only be responsible for handling one MIME content type
+   - Some repetition in controllers is forgivable
+   - Do not directly access `DbContext`s from anywhere inside of controllers
+   - Make proper use of HTTP status codes and avoid creating envelope formats
 
 Nothing about praxis will prevent you from deviating from this list.  That said, this list is based on real-world experience with web project structure.  It's intended to minimize the amount of code necessary to implement features as well as increase the modularity of and facilitate the refactoring of code.
