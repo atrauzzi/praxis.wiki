@@ -2,7 +2,7 @@ This is a list of things that you might be inclined to do or make, but are expli
 
  - Classes with the word `Repository` in their name
    - Make extension methods for `IQueryable` or `IEnumerable`
-   - Your `DbContext` is your repository.
+   - Your `DbContext` _is_ your repository.
  - Classes with the word `Helper` in their name
    - Instead, consider putting the desired functionality inside of your domain models
  - Classes with the word `Mapper` in their name
