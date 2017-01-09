@@ -1,4 +1,4 @@
-This is a list of things that you might be inclined to do or make, but are explicitly forbidden as part of the conventions for this project.
+This is a list of things that you might be inclined to do or make, but are explicitly forbidden as part of the conventions prescribed by this library.
 
  - Classes with the word `Repository` in their name
    - Make extension methods for `IQueryable` or `IEnumerable`
@@ -28,3 +28,5 @@ This is a list of things that you might be inclined to do or make, but are expli
  - Templates
    - Only reference JavaScript or CSS from templates referenced by controllers. Or, put differently, don't reference JavaScript or CSS from partials or layouts.
    - Only reference one JavaScript and one CSS file per page.
+
+Nothing about praxis will prevent you from deviating from this list.  That said, this list is based on real-world experience with web project structure.  It's intended to minimize the amount of code necessary to implement features as well as increase the modularity of and facilitate the refactoring of code.
