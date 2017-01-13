@@ -1,5 +1,5 @@
- - Trusted hosts
-   - Static
-   - Public Site
+## Trusted hosts
+ - Static
+ - Public Site
 
- - Manifests
+## Manifests
