@@ -1,0 +1,2 @@
+ - Trusted hosts
+ - Manifests
