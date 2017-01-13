@@ -1,4 +1,10 @@
- - Flysystem
+ - [Flysystem](https://github.com/thephpleague/flysystem)
    - [Microsoft ASP.net Core FileSystem](https://github.com/aspnet/FileSystem)
- - Guzzle - [FLURL](https://github.com/tmenier/Flurl)
- - ????
+ - [Guzzle](https://github.com/guzzle/guzzle)
+   - [FLURL](https://github.com/tmenier/Flurl)
+ - [illuminate/configuration](https://github.com/illuminate/config)
+   - [Microsoft ASP.net Core Options](https://github.com/aspnet/Options)
+ - [illuminate/queue](https://github.com/illuminate/queue)
+   - ????
+ - !!!!
+   - ????
