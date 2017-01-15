@@ -34,5 +34,8 @@ This is a list of things that you might be inclined to do or make, but are expli
    - Do not directly access `DbContext`s from anywhere inside of controllers
    - Do not create envelope formats for things like status information - instead, make proper use of HTTP status codes
    - Do not use attribute/conventions based routing
+ - Areas
+   - In and of themselves, areas were not a bad concept for older ASP.net projects
+   - Needing areas sometimes means you want separate projects as part of a microservice architecture
 
 Nothing about praxis will prevent you from deviating from this list.  That said, this list is based on real-world experience with web project structure.  It's intended to minimize the amount of code necessary to implement features as well as increase the modularity of and facilitate the refactoring of code.
